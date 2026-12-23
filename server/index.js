@@ -216,6 +216,12 @@ function sendHtml(res, file, status = 200) {
   res.status(status).sendFile(existsSync(file) ? file : join(dist, "index.html"));
 }
 
+// The Christmas greeting is a standalone page in public/vianoce/, not a route of the React app.
+// Its script and fonts are served by express.static above; only the page address needs this line.
+app.get("/vianoce", (req, res) => {
+  res.sendFile(join(dist, "vianoce", "index.html"));
+});
+
 // Express 5 / path-to-regexp: easiest catch-all is a regex route
 app.get(/.*/, (req, res) => {
   if (!knownPaths) return sendHtml(res, join(dist, "index.html"));
