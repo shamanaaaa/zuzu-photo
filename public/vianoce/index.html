@@ -245,13 +245,14 @@ html.intro .next, html.intro .scene .copy{opacity:0; visibility:hidden}
 @keyframes sway{0%,100%{transform:translate(-50%,-50%) rotate(-2.5deg)}50%{transform:translate(-50%,-50%) rotate(1.5deg)}}
 .vf__focus.lock{transform:translate(-50%,-50%) rotate(-1.5deg); box-shadow:0 26px 60px -18px rgba(0,0,0,.75), 0 0 0 2px var(--gold), 0 0 50px -4px rgba(220,180,138,.6)}
 .photo{width:100%; height:100%; display:grid; place-items:center; border-radius:2px; background:#1c1413; transition:background-color 1s ease}
-.vf[data-step="1"] .photo{background:#463028}
-.vf[data-step="2"] .photo{background:#74523d}
-.vf[data-step="3"] .photo{background:#a67c5b}
+.vf[data-step="1"] .photo{background:#3d2a24}
+.vf[data-step="2"] .photo{background:#5b4033}
+.vf[data-step="3"] .photo{background:#7f5b43}
+.vf[data-step="4"] .photo{background:#a67c5b}
 .cap{position:absolute; left:0; right:0; bottom:calc(var(--side) * .075); text-align:center; font-weight:600; font-size:calc(var(--side) * .075); color:#7a6a5e}
 .vf__count{font-weight:700}
-.vf__count.word{font-size:calc(var(--side) * .17)}
-.vf__list{top:calc(46% + min(30.7vw, 20vh, 8.85rem) + 1.5rem); font-size:1rem; font-weight:500}
+.vf__count.word{font-size:calc(var(--side) * .105)}
+.vf__list{top:calc(46% + min(30.7vw, 20vh, 8.85rem) + 1.5rem); font-size:.9375rem; font-weight:500}
 .vf__skip{right:max(1.5rem, env(safe-area-inset-right)); bottom:max(1.5rem, env(safe-area-inset-bottom))}
 @media (max-height:620px){
   .vf__list li:not(:last-child){display:none}
@@ -280,37 +281,38 @@ html.intro .next, html.intro .scene .copy{opacity:0; visibility:hidden}
   <div class="vf__focus" id="focus" aria-hidden="true"><div class="photo"><span class="vf__count" id="count"></span></div><span class="cap">Vianoce 2026</span></div>
   <ul class="vf__list" id="vfList" aria-hidden="true"></ul>
   <button class="ghost vf__skip" type="button" id="skip">Preskočiť</button>
-  <p class="sr-only">Na okamžitej fotografii sa postupne vyvolá svetlo, emócia a prirodzenosť. Potom cvakne spúšť a blesk sa rozsype na svetielka.</p>
+  <p class="sr-only">Na okamžitej fotografii sa postupne vyvolá čarovné svetlo, emócie a spomienka, ktorá ostane navždy. Potom príde úsmev, cvakne spúšť a blesk sa rozsype na svetielka.</p>
 </div>
 
 <main id="story">
   <section class="scene" data-scene="0">
     <div class="copy">
       <h1 class="sr-only">Veselé Vianoce</h1>
-      <p class="lead">Všetkým rodinám, ktoré sme tento rok fotili, aj tým, ktoré sme ešte nefotili.</p>
+      <p class="lead">Všetkým rodinám, s ktorými sme tento rok prežili čarovné chvíle pri fotení, aj tým, ktoré k nám ešte len prídu.</p>
+      <p>Nech sú vaše sviatky plné lásky, pokoja a úprimného smiechu.</p>
       <p class="sign">Prajú Zuzanka a Rastíček. Skúste ťuknúť do svetielok.</p>
     </div>
   </section>
 
   <section class="scene" data-scene="1">
     <div class="copy">
-      <h2>Zo srdca ďakujeme za rok 2026</h2>
-      <p>Za každý detský smiech v ateliéri, každé prvé fotenie aj každú rodinu, ktorá sa k nám vrátila. Vďaka vám chodíme do práce s radosťou.</p>
+      <h2>Zo srdca ďakujeme za čarovný rok 2026</h2>
+      <p>Za každý úprimný detský smiech v ateliéri, za zachytenie vašich prvých vzácnych chvíľ aj za to, že k nám s láskou chodíte zas a znova. Ste dôvodom, prečo otvárame dvere nášho ateliéru vždy s radosťou.</p>
     </div>
   </section>
 
   <section class="scene" data-scene="2">
     <div class="copy">
       <p class="label">Želanie na rok 2027</p>
-      <h2>Okamih trvá sekundu, spomienka celý život</h2>
-      <p>Prajeme vám pokojné sviatky a v novom roku veľa okamihov, ktoré budú stáť za spomienku.</p>
+      <h2>Nech vám každý deň prinesie dôvod na úsmev</h2>
+      <p>Prajeme vám najmä zdravie, láskavé dni v kruhu najbližších a mnoho krásnych chvíľ, na ktoré budete s láskou spomínať.</p>
     </div>
   </section>
 
   <section class="scene" data-scene="3">
     <div class="copy">
       <h2>Š<span class="tk">ť</span>astný nový rok</h2>
-      <p>Tešíme sa na vás v ateliéri aj v záhrade. Dovtedy si užite sviatky so svojimi najbližšími.</p>
+      <p>Nech vám každý prítomný okamih rozžiari úsmev. Tešíme sa na naše spoločné stretnutia v roku 2027.</p>
       <div class="actions">
         <a class="btn btn--main" href="/">Otvoriť zuzu-photo.sk</a>
         <button class="btn btn--quiet" type="button" id="replay">Prehrať znova</button>

@@ -552,7 +552,7 @@ window.addEventListener('resize', () => {
 
 /* ---------- viewfinder intro ---------- */
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const STEPS = ['Svetlo', 'Emócia', 'Prirodzenosť'];
+const STEPS = ['Svetlo je čarovné', 'Zaostrené na to najdôležitejšie', 'Emócie sú na mieste', 'Spomienka, ktorá ostane navždy'];
 const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5.2 5.2L20 7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>';
 let runId = 0, started = false, state = 'intro';
 
@@ -588,8 +588,8 @@ async function intro() {
     await sleep(740);
   }
   if (id !== runId) return;
-  setCount('Cvak!', true);
-  await sleep(680);
+  setCount('Úsmev, prosím', true);
+  await sleep(1250);
   if (id !== runId) return;
   compile();
 }
